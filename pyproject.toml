@@ -1,0 +1,9 @@
+[project]
+name = "ml-logreg-iris"
+version = "0.1.0"
+description = "Logistic regression with the Iris dataset."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+	"scikit-learn==1.8.0",
+]
